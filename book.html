@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Papper Guest House</title>
+    <link rel="stylesheet" href="./style/book.css">
+</head>
+
+<body>
+    <header class="cover">
+        <div class="title">
+            <p>Green Papper Guest House</p>
+        </div>
+
+    </header>
+
+    <nav class="navigation">
+        <a href="index.html"><b>Home</b></a>
+        <a href="room.html"><b>Room</b></a>
+        <a href="book.html"><b>Booking</b></a>
+        <a href="thanks.html"><b>Thanks</b></a>
+    </nav>
+
+    <main>
+        <form action="./thanks.html" method="get">
+            <fieldset>
+                <legend>About You</legend>
+                <div class="input-information">
+                    <label for="b-name">Full Name*</label> <br>
+                    <input type="text" id="b-name" placeholder="Enter your name" required>
+                </div><br>
+
+                <div class="input-information">
+                    <label for="b-email">Email*</label> <br>
+                    <input type="email" id="b-email" required placeholder="enter your email">
+                </div><br>
+
+                <div class="input-information">
+                    <label for="b-phone">Phone*</label> <br>
+                    <input type="text" id="b-phone" required placeholder="Enter your phone number">
+                </div><br>
+
+                <div>
+                    <label for="country">Select Your Country*</label> <br>
+                    <select id="country" name="country" required>
+                        <option value="">-- Choose Your Country --</option>
+                        <option value="Cambodia">Cambodia</option>
+                        <option value="Thailand">Thailand</option>
+                        <option value="Vietnam">Vietnam</option>
+                        <option value="Laos">Laos</option>
+                        <option value="Indonesia">Indonesia</option>
+                        <option value="Malaysia">Malaysia</option>
+                        <option value="Singapore">Singapore</option>
+                        <option value="China">China</option>
+                        <option value="Japan">Japan</option>
+                        <option value="South Korea">South Korea</option>
+                        <option value="United States">United States</option>
+                        <option value="United Kingdom">United Kingdom</option>
+                    </select>
+                </div>
+            </fieldset> <br><br>
+
+            <fieldset>
+                <legend>Your stay</legend>
+
+                <div class="input-information">
+                    <div class="in_out">
+                        <div>
+                            <label for="b-checkin">Check-in*</label>
+                            <input type="date" name="Check-in" id="b-checkin" min="2026-12-05" required>
+                        </div>
+
+                        <div>
+                            <label for="b-checkout">Check-out*</label>
+                            <input type="date" name="Check-out" id="b-checkout" min="2026-12-05" required>
+                        </div>
+                    </div><br>
+                </div>
+
+                <div class="input-information">
+                    <label for="b-guest">Guest</label>
+                    <input type="text" placeholder="Amount guest">
+                </div><br>
+
+                <div>
+                    <label for="b-room">Room</label><br>
+
+                    <input type="radio" name="room" id="fan" required>
+                    <label for="fan">Fan Room</label><br>
+
+                    <input type="radio" name="room" id="family" required>
+                    <label for="family">family Room</label><br>
+
+                    <input type="radio" name="room" id="dorm" required>
+                    <label for="dorm">Dorm Room</label><br>
+                </div>
+            </fieldset> <br><br>
+
+            <fieldset>
+                <legend>Extras</legend>
+                <div>
+                    <input type="checkbox" name="extra" id="a">
+                    <label for="a">Airport pickup</label> <br>
+
+                    <input type="checkbox" name="extra" id="b">
+                    <label for="b">Bicycle rental</label> <br>
+
+                    <input type="checkbox" name="extra" id="c">
+                    <label for="c">Boat trip</label>
+                </div> <br>
+
+                <div>
+                    <label for="text">Speacial request</label><br>
+                    <textarea name="text" id="text" placeholder="Enter your request"></textarea>
+                </div>
+            </fieldset><br><br>
+
+            <div class="input-information">
+                <button>Book now</button>
+                <button>Clear</button>
+            </div>
+        </form>
+
+
+    </main>
+
+    <footer class="footer">
+        &copy Kampot Guest House 2026
+    </footer>
+</body>
+
+</html>
